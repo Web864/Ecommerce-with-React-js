@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Ecommerce-with-React-js/static/css/main.60d17ff4.css",
-    "main.js": "/Ecommerce-with-React-js/static/js/main.4e055cdf.js",
+    "main.css": "/Ecommerce-with-React-js/static/css/main.b2386eef.css",
+    "main.js": "/Ecommerce-with-React-js/static/js/main.1ca13262.js",
     "static/media/Summer.mp4": "/Ecommerce-with-React-js/static/media/Summer.866f1bd2da23794965bb.mp4",
     "static/media/4.jpg": "/Ecommerce-with-React-js/static/media/4.59cb1959566154733a47.jpg",
     "static/media/3.jpg": "/Ecommerce-with-React-js/static/media/3.78115f76abc8fbb20bad.jpg",
@@ -37,11 +37,11 @@
     "static/media/logo.jpg": "/Ecommerce-with-React-js/static/media/logo.21e1025d9e2d6adb11c6.jpg",
     "static/media/female-fashion.webp": "/Ecommerce-with-React-js/static/media/female-fashion.d8d3089205518d4be49d.webp",
     "index.html": "/Ecommerce-with-React-js/index.html",
-    "main.60d17ff4.css.map": "/Ecommerce-with-React-js/static/css/main.60d17ff4.css.map",
-    "main.4e055cdf.js.map": "/Ecommerce-with-React-js/static/js/main.4e055cdf.js.map"
+    "main.b2386eef.css.map": "/Ecommerce-with-React-js/static/css/main.b2386eef.css.map",
+    "main.1ca13262.js.map": "/Ecommerce-with-React-js/static/js/main.1ca13262.js.map"
   },
   "entrypoints": [
-    "static/css/main.60d17ff4.css",
-    "static/js/main.4e055cdf.js"
+    "static/css/main.b2386eef.css",
+    "static/js/main.1ca13262.js"
   ]
 }
